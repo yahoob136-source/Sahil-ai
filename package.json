@@ -1,0 +1,16 @@
+{
+  "name": "sahil-ai-bot",
+  "version": "1.0.0",
+  "description": "SAHIL AI Telegram Bot",
+  "main": "sahil-ai-bot.js",
+  "scripts": {
+    "start": "node sahil-ai-bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
